@@ -1,0 +1,248 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+  background:
+   url(https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/White_Toyota_Corolla_sedan_in_San_Jose_California_dllu.jpg/1280px-White_Toyota_Corolla_sedan_in_San_Jose_California_dllu.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail)center / cover no-repea;
+}
+
+/* - Hero -- */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  /* Put your airplane photo in the same folder and name it plane.jpg */
+background-image:url(../../Downloads/austin-neill-emH2e5SBifE-unsplash.jpg);
+    /* url("")
+    center / cover no-repeat */
+}
+
+/* dark blue overlay on top of the image */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(20, 35, 70, 0.6);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1000px;
+  padding: 0 20px;
+}
+
+.hero-content h1 {
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+}
+
+.hero-content p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 55px;
+}
+
+/* ---------- Buttons ---------- */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 32px;
+  border: 2px solid #fff;
+  color: #fff;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.btn:hover {
+  background: #fff;
+  color: #1f2a44;
+}
+
+/* ---------- Arrows ---------- */
+.arrows {
+  position: absolute;
+  right: 140px;
+  bottom: 60px;
+  z-index: 2;
+  display: flex;
+  gap: 10px;
+}
+
+.arrow {
+  width: 42px;
+  height: 42px;
+  background: #fff;
+  color: #222;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.arrow:hover {
+  background: #1f2a44;
+  color: #fff;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 992px) {
+  .hero-content h1 {
+    font-size: 44px;
+  }
+  .arrows {
+    right: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-content h1 {
+    font-size: 30px;
+    letter-spacing: 2px;
+  }
+  .hero-content p {
+    font-size: 14px;
+    margin-bottom: 35px;
+  }
+  .arrows {
+    right: 20px;
+    bottom: 20px;
+  }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f7fc;
+}
+
+.services {
+    width: 90%;
+    max-width: 1200px;
+    margin: 50px auto;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card {
+    width: 33.33%;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.image {
+    width: 100%;
+    height: 230px;
+}
+
+.image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.icon {
+    position: absolute;
+    top: 230px;
+    left: 0;
+    width: 75px;
+    height: 52px;
+    background-color: #244b78;
+    color: white;
+    border-radius: 0 30px 30px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+.content {
+    padding: 30px 20px;
+}
+
+.content h2 {
+    font-size: 20px;
+    color: #263b55;
+    margin-bottom: 24px;
+}
+
+.content p {
+    font-size: 15px;
+    color: #777;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.content a {
+    display: inline-block;
+    background-color: #344d6b;
+    color: white;
+    text-decoration: none;
+    padding: 12px 38px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.content a:hover {
+    background-color: #172b45;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+    .services {
+        flex-wrap: wrap;
+    }
+
+    .card {
+        width: 45%;
+    }
+}
+
+@media (max-width: 600px) {
+    .services {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+}
